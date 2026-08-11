@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+   <bean id="dept" class="com.nit.SpringCoreTask_2_Day_18.Department">
+   <constructor-arg value="10001"></constructor-arg>
+   <constructor-arg value="Java Developer"></constructor-arg>
+   <constructor-arg value="Pune"></constructor-arg>
+   </bean>
+    
+    
+    <bean id="employee" class="com.nit.SpringCoreTask_2_Day_18.Employee">
+    <constructor-arg value="101"></constructor-arg>
+    <constructor-arg value="Bushra Untwale"></constructor-arg>
+    <constructor-arg value="30000.00"></constructor-arg>
+    <constructor-arg ref="dept"></constructor-arg>
+    </bean>
+
+</beans>

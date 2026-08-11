@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="library1"
+		class="com.nit.SpringCoreLibraryManagmentScenario.Library"
+		init-method="init" destroy-method="destroy">
+
+		<constructor-arg name="libraryName" value="Central Library"></constructor-arg>
+		<property name="inChargePerson" value="Asif"></property>
+		<property name="contactNumber" value="7028712411"></property>
+
+		<property name="genres">
+			<list>
+				<value>Java</value>
+				<value>Spring</value>
+			</list>
+		</property>
+
+	</bean>
+
+
+	<bean id="library2"
+		class="com.nit.SpringCoreLibraryManagmentScenario.Library"
+		init-method="init" destroy-method="destroy"
+		autowire-candidate="default">
+
+		<constructor-arg name="libraryName" value="Digital Library"></constructor-arg>
+		<property name="inChargePerson" value="Asmita"></property>
+		<property name="contactNumber" value="0928712411"></property>
+
+		<property name="genres">
+			<list>
+				<value>C</value>
+				<value>AWS</value>
+			</list>
+		</property>
+
+	</bean>
+
+
+	<bean id="library3"
+		class="com.nit.SpringCoreLibraryManagmentScenario.Library"
+		init-method="init" destroy-method="destroy"
+		autowire-candidate="default">
+
+		<constructor-arg name="libraryName" value="Collage Library"></constructor-arg>
+		<property name="inChargePerson" value="Collage"></property>
+		<property name="contactNumber" value="3658712411"></property>
+		<property name="genres">
+			<list>
+				<value>Operating System</value>
+				<value>Mobile Application Development</value>
+			</list>
+
+		</property>
+
+	</bean>
+
+	<bean id="libraryService"
+		class="com.nit.SpringCoreLibraryManagmentScenario.LibraryService"
+		autowire="byType">
+	</bean>
+
+</beans>

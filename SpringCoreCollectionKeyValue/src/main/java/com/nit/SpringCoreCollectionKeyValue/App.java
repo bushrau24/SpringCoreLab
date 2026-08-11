@@ -1,0 +1,19 @@
+package com.nit.SpringCoreCollectionKeyValue;
+
+import org.springframework.context.ApplicationContext;
+import org.springframework.context.support.ClassPathXmlApplicationContext;
+
+/**
+ * Hello world!
+ *
+ */
+public class App 
+{
+    public static void main( String[] args )
+    {
+        System.out.println( "Hello World!" );
+        ApplicationContext context = new ClassPathXmlApplicationContext("application-context.xml");
+        RechargePlan rp= context.getBean("recharge", RechargePlan.class);
+        System.out.println(rp);
+    }
+}

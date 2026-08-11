@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="trainingInstitute"
+		class="com.nit.SpringCore.TrainingInstitute">
+		<property name="instituteName"
+			value="Naresh i Technology"></property>
+
+		<property name="branches">
+			<list>
+				<value>Hyderabad</value>
+				<value>Bangalore</value>
+				<value>Pune</value>
+				<value>Chennai</value>
+
+
+			</list>
+		</property>
+
+		<property name="technologies">
+
+			<set>
+
+				<value>Full Stack Java</value>
+				<value>Full Stack Python</value>
+				<value>Full Stack Data Science</value>
+				<value>Full Stack DevOps</value>
+
+
+			</set>
+		</property>
+
+		<property name="courseFees">
+
+			<map>
+
+				<entry key="Full Stack Java" value="30000"></entry>
+				<entry key="Full Stack Python" value="20000"></entry>
+				<entry key="Full Stack Data Science" value="350000"></entry>
+				<entry key="Full Stack DevOps" value="40000"></entry>
+			</map>
+		</property>
+	</bean>
+
+</beans>

@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="lunchCombo"
+		class="com.nit.SpringCoreConstructorDIUsingList.LunchCombo">
+		
+		<constructor-arg name="comboName" value="Special Lunch Combo"></constructor-arg>
+		<constructor-arg name="foodItems">
+			<list>
+				<value>Veg Biryani</value>
+				<value>Paneer Butter Masala</value>
+				<value>Veg Biryani</value>
+				<value>Butter Naan</value>
+				<value>Gulab Jamun</value>
+				<value>Soft Drink</value>
+
+			</list>
+		</constructor-arg>
+	</bean>
+
+
+</beans>

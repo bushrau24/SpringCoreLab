@@ -1,0 +1,31 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+
+	<bean id="department"
+		class="com.nit.SpringCoreTaskDayUsingLomBokTask_2_18.Department">
+
+		<constructor-arg index="0" value="101" />
+		<constructor-arg index="1" value="Java Developer" />
+		<constructor-arg index="2" value="Hyderabad" />
+
+	</bean>
+
+	<bean id="employee"
+		class="com.nit.SpringCoreTaskDayUsingLomBokTask_2_18.Employee">
+
+		<constructor-arg index="0" value="100001" />
+		<constructor-arg index="1" value="Bushra Untwale" />
+		<constructor-arg index="2" value="30000" />
+		<constructor-arg index="3" ref="department" />
+
+	</bean>
+
+</beans>
+  

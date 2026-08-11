@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+           
+           
+  <bean id="books" class="com.nit.SpringCoreSDICDIDay1.Book">
+<property name="bookId" value="101"></property>
+<property name="bookName" value="Java"></property>
+<property name="authorName" value="Games Gosling"></property>
+<property name="price" value="2000 "></property>
+</bean>
+           
+           
+<bean id="bookc" class="com.nit.SpringCoreSDICDIDay1.Book">
+
+<constructor-arg value="102"></constructor-arg>
+<constructor-arg value="Spring"></constructor-arg>
+<constructor-arg value="Rod Johnson"></constructor-arg>
+<constructor-arg value="1500"></constructor-arg>
+
+
+</bean>
+
+</beans>

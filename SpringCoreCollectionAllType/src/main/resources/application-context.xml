@@ -1,0 +1,36 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+       http://www.springframework.org/schema/beans
+       https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+<bean id="library" class="com.nit.SpringCoreCollectionAllType.Library">
+<property name="title">
+<list>
+<value>Java</value>
+<value>Python</value>
+<value>Java</value>
+</list>
+</property>
+
+<property name="emailId">
+    <set>
+        <value>bushra@gmail.com</value>
+        <value>john@gmail.com</value>
+        <value>anuji@gmail.com</value>
+    </set>
+</property>
+
+<property name="ISBN">
+
+<map>
+<entry key="ISBN101" value="10"></entry>
+<entry key="ISBN102" value="20"></entry>
+<entry key="ISBN103" value="15"></entry>
+</map>
+</property>
+</bean>
+
+</beans>

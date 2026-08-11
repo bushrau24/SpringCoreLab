@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+       xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+       xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+           
+           <bean id="department" class="com.nit.SpringCoreTask_3_Day_18.Department">
+           <property name="deptName" value="IT"></property>
+           <property name="deptId" value="1001"></property>
+           <property name="deptLocation" value="Latur"></property>
+           </bean>
+           
+           <bean id="employee" class="com.nit.SpringCoreTask_3_Day_18.Employee" autowire="byType">
+           
+           <property name="empId" value="200002"></property>
+           <property name="empName" value="Bushra Untwale"></property>
+           <property name="empSalary" value="20000.00"></property>
+         
+           </bean>
+           
+           </beans>

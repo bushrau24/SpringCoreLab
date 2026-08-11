@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<beans xmlns="http://www.springframework.org/schema/beans"
+	xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance"
+	xsi:schemaLocation="
+           http://www.springframework.org/schema/beans
+           https://www.springframework.org/schema/beans/spring-beans.xsd">
+
+	<bean id="course"
+		class="com.nit.SpringCoreCollectionTypeUnique.StudentEnrollment">
+		<property name="courseName" value="java"></property>
+		<property name="student">
+			<set>
+				<value>Bushra</value>
+				<value>Ayesha</value>
+				<value>Asif</value>
+				<value>Asmita</value>
+				<value>Bushra</value>
+			</set>
+		</property>
+
+	</bean>
+
+</beans>
